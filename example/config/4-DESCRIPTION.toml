@@ -1,0 +1,34 @@
+# §2 Overall Description (4-DESCRIPTION.typ)
+perspective = "Tyk-Tawk represents the pinnacle of late-stage capitalist innovation, replacing outdated concepts like 'money' or 'wages' with the hyper-efficient extraction of actual human time left alive."
+
+user-classes = "1. The 'Contented': Users providing their lifespan. 2. The 'Benefactors': Billionaires purchasing lifespan to watch arbitrary videos."
+environment = "Any device capable of rendering a 15-second loop while covertly running the lifespan-extraction chronometer algorithm."
+constraints = "Must strictly comply with the 'Time Is Literally Money Act of 2025'."
+user-documentation = "A 400-page unskippable Terms of Service agreement."
+assumptions = "We assume the user base values fleeting algorithmic validation more than their cardiovascular longevity."
+
+[[features]]
+id = "SF-1"
+name = "Lifespan Liquidation Engine"
+description = "Automatically deducts 1 minute of biological life for every 10 seconds of content consumed. Users receive 'Tyk-Coins' in return."
+priority = "Mission Critical"
+stimulus-response = "User scrolling -> Chronometer deducts lifespan -> Ad plays."
+
+[[features.requirements]]
+id = "LLE-1"
+description = "The application MUST ensure the user's pulse rate is monitored to accurately deduct time."
+
+[[features.requirements]]
+id = "LLE-2"
+description = "The application SHALL prominently display the 'Time Remaining' counter to instill a persistent sense of existential dread."
+
+[[features]]
+id = "SF-2"
+name = "Paradoxical Productivity Loop"
+description = "Users can earn back their lifespan by completing CAPTCHAs that train the AI replacing their day job."
+priority = "High"
+stimulus-response = "User performs free labor -> AI gets smarter -> User gets 3 seconds of life back."
+
+[[features.requirements]]
+id = "PPL-1"
+description = "The AI MUST mock the user's inefficiency during the CAPTCHA process."

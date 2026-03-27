@@ -1,0 +1,29 @@
+[[interface]]
+title = "Clinical Portal"
+type = "user"
+description = "Web-based interface for clinicians. Includes patient chart viewer, SOAP note editor, order entry, and inbox. Must meet WCAG 2.1 AA."
+
+[[interface]]
+title = "Patient Mobile App"
+type = "user"
+description = "Flutter-based mobile app for appointment booking, telemedicine visits, prescription refills, and health record viewing."
+
+[[interface]]
+title = "HL7 FHIR R4 API"
+type = "software"
+description = "RESTful API conforming to HL7 FHIR R4 for Patient, Encounter, Observation, MedicationRequest, and DiagnosticReport resources."
+
+[[interface]]
+title = "Lab Information System"
+type = "software"
+description = "Bidirectional HL7v2 ADT/ORM/ORU message exchange with reference laboratories."
+
+[[interface]]
+title = "Video Conferencing"
+type = "communications"
+description = "WebRTC-based telemedicine with TURN/STUN fallback. End-to-end encrypted. Supports screen sharing for imaging review."
+
+[[interface]]
+title = "Billing Clearinghouse"
+type = "communications"
+description = "X12 837P/835 electronic claims submission and remittance advice processing."

@@ -1,0 +1,39 @@
+title = "IEEE 830-1998 Compliance Rubric"
+
+[[sections]]
+name = "1. Introduction"
+status = true
+xref = "§1"
+
+[[sections]]
+name = "2. Overall Description"
+status = true
+xref = "§2"
+
+[[sections]]
+name = "3. External Interfaces"
+status = true
+xref = "§3"
+
+[[sections]]
+name = "4. System Features"
+status = true
+xref = "§4"
+
+[[criteria]]
+criterion = "Correctness"
+met = true
+description = "Does the SRS accurately describe TickTock's behavior?"
+
+[[criteria]]
+criterion = "Completeness"
+met = false
+description = "Are all significant requirements included?"
+
+[[requirements]]
+id = "FR-1"
+unit = "src/collab/playlist.ts"
+
+[[requirements]]
+id = "FR-2"
+unit = "src/audio/clip-recorder.ts"

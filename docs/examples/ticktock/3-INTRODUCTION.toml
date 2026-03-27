@@ -1,0 +1,5 @@
+purpose = "TickTock v0.1.0 is a cross-platform music streaming service. This SRS covers the mobile app, web player, and backend API surfaces."
+conventions = "Functional requirements use FR- prefixes. Non-functional use NFR-. Priority levels are High, Medium, Low."
+audience = "Product managers, mobile/web engineers, QA testers, and external API partners."
+scope = "TickTock enables users to create collaborative playlists, share 30-second audio clips, and discover music via social graph analysis. It integrates with label APIs for licensed content."
+references = ""

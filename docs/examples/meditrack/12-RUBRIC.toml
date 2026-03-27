@@ -1,0 +1,57 @@
+title = "IEEE 830-1998 Compliance Rubric"
+
+[[sections]]
+name = "1. Introduction"
+status = true
+xref = "§1"
+
+[[sections]]
+name = "2. Overall Description"
+status = true
+xref = "§2"
+
+[[sections]]
+name = "3. External Interfaces"
+status = true
+xref = "§3"
+
+[[sections]]
+name = "4. System Features"
+status = true
+xref = "§4"
+
+[[sections]]
+name = "5. Non-Functional Req."
+status = true
+xref = "§5"
+
+[[criteria]]
+criterion = "Correctness"
+met = true
+description = "Does the SRS accurately describe MediTrack's clinical workflows?"
+
+[[criteria]]
+criterion = "Unambiguity"
+met = true
+description = "Is every requirement statement subject to only one interpretation?"
+
+[[criteria]]
+criterion = "Completeness"
+met = false
+description = "Are all HIPAA technical safeguards addressed?"
+
+[[requirements]]
+id = "CR-1"
+unit = "src/services/patient-record.ts"
+
+[[requirements]]
+id = "CR-2"
+unit = "src/services/clinical-decision-support.ts"
+
+[[requirements]]
+id = "CR-3"
+unit = "src/services/telemedicine.ts"
+
+[[requirements]]
+id = "CR-6"
+unit = "src/services/audit-logger.ts"

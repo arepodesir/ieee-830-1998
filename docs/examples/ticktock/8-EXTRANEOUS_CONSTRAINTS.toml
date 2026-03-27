@@ -1,0 +1,5 @@
+constraints = """
+- DMCA compliance for user-uploaded content
+- COPPA compliance for users under 13
+- GDPR data portability for EU users
+"""

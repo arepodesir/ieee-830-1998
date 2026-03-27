@@ -1,0 +1,17 @@
+[[metadata.authors]]
+name = "Dr. Samira Chen"
+email = "s.chen@healthbridge.org"
+affiliation = "HealthBridge Systems"
+orcid = "0000-0001-2345-6789"
+corresponding = true
+
+[metadata]
+title = "MediTrack"
+subtitle = "Electronic Health Records Platform"
+version = "2.0.0"
+status = "In Review"
+date = "2026-03-02"
+organization = "HealthBridge Systems"
+document-type = "Software Requirements Specification"
+keywords = ["healthcare", "EHR", "telemedicine", "HIPAA"]
+abstract = "This document specifies requirements for MediTrack v2.0, a HIPAA-compliant EHR platform with telemedicine, clinical decision support, and interoperability via HL7 FHIR."

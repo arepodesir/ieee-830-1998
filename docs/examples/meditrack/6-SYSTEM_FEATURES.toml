@@ -1,0 +1,36 @@
+[[feature]]
+id = "CR-1"
+name = "Patient Record Management"
+description = "CRUD operations on patient demographics, problem lists, medication lists, and allergy records conforming to USCDI v3."
+priority = "High"
+stimulus-response = "Clinician opens chart → System retrieves FHIR Patient bundle → Renders structured view < 2s"
+
+[[feature]]
+id = "CR-2"
+name = "Clinical Decision Support"
+description = "Rule-based alerts for drug interactions, allergy contraindications, and preventive care gaps."
+priority = "High"
+
+[[feature]]
+id = "CR-3"
+name = "Telemedicine Visits"
+description = "Scheduled and on-demand video visits with integrated SOAP note capture and e-prescribing."
+priority = "High"
+
+[[feature]]
+id = "CR-4"
+name = "E-Prescribing"
+description = "Electronically transmit prescriptions to pharmacies via NCPDP SCRIPT 2017071."
+priority = "High"
+
+[[feature]]
+id = "CR-5"
+name = "Appointment Scheduling"
+description = "Calendar-based scheduling with patient self-booking, reminders, and waitlist management."
+priority = "Medium"
+
+[[feature]]
+id = "CR-6"
+name = "Audit Logging"
+description = "Immutable log of all PHI access events for HIPAA compliance with 6-year retention."
+priority = "High"

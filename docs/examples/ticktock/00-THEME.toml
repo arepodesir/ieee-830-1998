@@ -1,0 +1,8 @@
+section-gap = "1.5em"
+subsection-gap = "1em"
+paragraph-gap = "0.65em"
+
+[colors]
+primary = "#1a1a2e"
+accent = "#e94560"
+text = "#eaeaea"

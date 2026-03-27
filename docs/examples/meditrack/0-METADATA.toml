@@ -1,0 +1,17 @@
+documenttype = "Software Requirements Specification"
+keywords = ["healthcare", "EHR", "telemedicine", "HIPAA"]
+description = "SRS for MediTrack, a HIPAA-compliant electronic health records platform."
+title = "MediTrack"
+subtitle = "Electronic Health Records Platform"
+version = "2.0.0"
+status = "In Review"
+date = "2026-03-02"
+organization = "HealthBridge Systems"
+abstract = "This document specifies the software requirements for MediTrack, a cloud-based electronic health records (EHR) platform providing patient management, telemedicine integration, and clinical decision support."
+anonymous = false
+glossary = []
+
+[[authors]]
+name = "Dr. Samira Chen"
+email = "s.chen@healthbridge.org"
+corresponding = true

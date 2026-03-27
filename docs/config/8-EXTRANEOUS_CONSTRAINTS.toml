@@ -1,0 +1,8 @@
+# §8 Other Requirements
+
+constraints = """
+- *Internationalization*: All user-facing strings in the demo must support i18n via data attributes
+- *Legal*: ISC license. No patent encumbrances on algorithms used
+- *Reuse*: Core module must be importable as ESM, CJS, and UMD
+- *Accessibility*: Effects must respect `prefers-reduced-motion` media query
+"""

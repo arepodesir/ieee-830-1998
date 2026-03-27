@@ -1,0 +1,21 @@
+# §5 Non-Functional Requirements
+
+performance = """
+- Shadow generation: < 1ms per element on modern hardware
+- SVG filter application: < 5ms per element
+- Total bundle size: < 50KB minified + gzipped
+- First Contentful Paint impact: < 100ms additional
+"""
+
+safety = """No safety-critical requirements. The system operates entirely in the browser DOM and does not control physical actuators or safety-relevant hardware."""
+
+security = """No authentication or user data storage. All processing is client-side. No network requests are made by the library. Third-party adapter code must not introduce XSS vectors via innerHTML."""
+
+quality = """
+- *Portability*: Must work across Chrome, Firefox, Safari, Edge without polyfills
+- *Maintainability*: All public API functions must have TSDoc annotations
+- *Testability*: Core module must achieve >90% line coverage
+- *Usability*: `autoInit()` must require zero configuration for basic usage
+"""
+
+business = """The library is open-source (ISC license). No commercial restrictions on use. Derivative works must preserve the license notice."""

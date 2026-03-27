@@ -1,0 +1,23 @@
+[[term]]
+term = "EHR"
+definition = "Electronic Health Record — a digital version of a patient's paper chart."
+
+[[term]]
+term = "FHIR"
+definition = "Fast Healthcare Interoperability Resources — an HL7 standard for exchanging healthcare data electronically."
+
+[[term]]
+term = "PHI"
+definition = "Protected Health Information — individually identifiable health information covered by HIPAA."
+
+[[term]]
+term = "HIPAA"
+definition = "Health Insurance Portability and Accountability Act — US federal law governing healthcare data privacy and security."
+
+[[term]]
+term = "CDS"
+definition = "Clinical Decision Support — computer-based information to assist clinicians in making healthcare decisions."
+
+[[term]]
+term = "USCDI"
+definition = "United States Core Data for Interoperability — standardized set of health data classes and elements."

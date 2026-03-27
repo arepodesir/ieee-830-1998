@@ -1,0 +1,14 @@
+performance = """
+- Audio stream start: < 2 seconds on 4G
+- Collaborative sync latency: < 500ms
+- Feed load time: < 1 second
+- Support 100K concurrent collaborative sessions
+"""
+safety = "No safety-critical requirements."
+security = "OAuth 2.0 authentication. All audio streams encrypted via TLS 1.3. RBAC for admin functions. GDPR-compliant data handling."
+quality = """
+- *Availability*: 99.9% uptime SLA
+- *Scalability*: Horizontal scaling for stream engine
+- *Usability*: Onboarding completion rate > 80%
+"""
+business = "Freemium model: basic tier (ad-supported), premium tier (offline + lossless). Revenue share with labels per stream."

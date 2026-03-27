@@ -1,0 +1,20 @@
+
+# ── §5 Non-Functional Requirements (7-REQUIREMENTS.typ) ─────────────────────
+# performance — §5.1: Response times, throughput, resource limits.
+performance = """
+- Shadow generation: < 1ms per element
+- SVG filter application: < 5ms per element
+- Memory: < 50KB minified bundle
+"""
+
+# safety — §5.2: Loss/damage prevention, safeguards, certifications.
+safety = ""
+
+# security — §5.3: Encryption, auth, RBAC, compliance (GDPR, etc.).
+security = ""
+
+# quality-attributes — §5.4: Availability, maintainability, portability, usability.
+quality-attributes = ""
+
+# business-rules — §5.5: Operating principles, role-based function access.
+business-rules = ""

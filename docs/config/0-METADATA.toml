@@ -1,0 +1,21 @@
+# IEEE 830-1998 SRS Template — Document Metadata
+# Values here serve as overrides for the cover page.
+# Primary values come from 1-COVER.toml metadata section.
+
+documenttype = "Software Requirements Specification"
+keywords = ["requirements", "specification", "IEEE 830-1998"]
+description = "Software Requirements Specification for the TRANSLUX project."
+title = "TRANSLUX"
+subtitle = "Style System"
+version = "1.000"
+status = "Draft"
+date = "2026-03-02"
+organization = "Western Governors University"
+abstract = ""
+anonymous = false
+glossary = []
+
+[[authors]]
+name = "Arepo Desir"
+email = "arepodesir@gmail.com"
+corresponding = true

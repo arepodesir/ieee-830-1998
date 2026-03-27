@@ -1,0 +1,24 @@
+# §1: What product this SRS covers, revision, scope boundaries.
+
+# scope — §1.4: Short product description, benefits, goals, business strategy.
+scope = """
+TRANSLUX provides exportable styles consumable by any web framework. The system consists of:
+- *Core Module*: TypeScript library with functional API
+- *Adapters*: Framework bindings (Vanilla, React, Solid, Vue, Fourthwall)
+- *Demo*: Three-column blog showcasing the style system
+"""
+
+# references — §1.5: Related documents, URLs, standards referenced by this SRS.
+references = ""
+
+
+# ── §6 Other Requirements (8-EXTRANEOUS_CONSTRAINTS.typ) ────────────────────
+# other-requirements — Database, i18n, legal, reuse objectives.
+other-requirements = ""
+
+purpose = """TRANSLUX is a framework-agnostic UI style system providing physics-based transluminescent effects inspired by Apple's "Liquid Glass" design language. 
+              It delivers:
+- Diffuse glow shadows with physically accurate light falloff
+- Trans-pride color accents (blue, pink, white) as border glows
+- SVG displacement filters for refraction simulation
+- Zero-dependency vanilla JavaScript/TypeScript core"""

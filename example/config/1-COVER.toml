@@ -1,0 +1,25 @@
+# §1: What product this SRS covers, revision, scope boundaries.
+
+# metadata — Document metadata, rendered on cover page.
+# abstract — Cover Page abstract block. Rendered below title/authors.
+
+[[metadata.authors]]
+name = "Billionaire Tech Bro #42"
+email = "synergy@tyktawk.io"
+affiliation = "Late Stage Capitalism Corp"
+orcid = "0000-0000-0000-0000"
+postal = "1000 Silicon Valley Blvd, CA 90210"
+corresponding = true
+
+[metadata]
+title = "Tyk-Tawk"
+subtitle = "Monetizing Your Finite Existence"
+version = "0.0.1"
+status = "Alpha"
+date = "2026-03-02"
+organization = "Late Stage Capitalism Corp"
+document-type = "Software Requirements Specification"
+keywords = ["hyper-capitalism", "dystopia", "time-theft", "SaaS"]
+abstract = """This document specifies the software requirements for Tyk-Tawk, a revolutionary platform 
+              where users trade their actual, finite lifespan as a currency for gig-economy micro-tasks. 
+              It outlines the dystopian core mechanics required to successfully convert human existence into shareholder value."""

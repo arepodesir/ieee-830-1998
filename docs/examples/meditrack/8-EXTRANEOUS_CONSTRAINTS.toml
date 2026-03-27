@@ -1,0 +1,7 @@
+constraints = """
+- HIPAA Security Rule (45 CFR §164.312) compliance mandatory
+- SOC 2 Type II annual audit
+- ONC Health IT Certification (§170.315) for Meaningful Use
+- Data must reside within US borders (AWS GovCloud us-gov-west-1)
+- BAA required with all subprocessors
+"""

@@ -1,0 +1,17 @@
+documenttype = "Software Requirements Specification"
+keywords = ["music", "streaming", "social", "SRS"]
+description = "SRS for TickTock, a social music streaming platform."
+title = "TickTock"
+subtitle = "Social Music Streaming"
+version = "0.1.0"
+status = "Draft"
+date = "2026-03-02"
+organization = "Harmonic Labs Inc."
+abstract = "This document specifies the software requirements for TickTock, a social music streaming platform combining real-time collaborative playlists with short-form audio content."
+anonymous = false
+glossary = []
+
+[[authors]]
+name = "Jordan Rivera"
+email = "jordan@harmoniclabs.io"
+corresponding = true

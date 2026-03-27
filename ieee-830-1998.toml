@@ -1,0 +1,30 @@
+[metadata]
+name = "ieee-830-1998"
+types = ["specification", "software", "ieee"]
+mach = 1.1
+date = "2026-03-03T22:37:00-05:00"
+description = "IEEE 830-1998 Software Specification Template for AREPO"
+source = "https://standards.ieee.org/ieee/830/1222/"
+locations = ["TETSAIGA", "ALPHA"]
+
+[[depdenency]]
+name = "apa7-ish"
+version = "0.2.0"
+
+[[element]]
+name = "1-INTRODUCTION"
+
+[[element]]
+name = "2-OVERALL-DESCRIPTION"
+
+[[element]]
+name = "3-REQUIREMENTS"
+
+[[element]]
+name = "4-OTHER-NON-FUNCTIONAL-REQUIREMENTS"
+
+[[element]]
+name = "5-APPENDICES"
+
+[[element]]
+name = "6-INDEX"

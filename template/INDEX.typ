@@ -1,0 +1,13 @@
+
+#include "1-COVER.typ"
+#include "2-TABLE_OF_CONTENTS.typ"
+#include "3-INTRODUCTION.typ"
+#include "4-DESCRIPTION.typ"
+#include "5-INTERFACES.typ"
+#include "6-SYSTEM_FEATURES.typ"
+#include "7-REQUIREMENTS.typ"
+#include "8-EXTRANEOUS_CONSTRAINTS.typ"
+#include "9-GLOSSARY.typ"
+#include "10-ANALYSIS_MODELS.typ"
+#include "11-TO_BE_DETERMINED.typ"
+#include "12-RUBRIC.typ"

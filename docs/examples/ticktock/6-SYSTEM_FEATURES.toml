@@ -1,0 +1,24 @@
+[[feature]]
+id = "FR-1"
+name = "Collaborative Playlists"
+description = "Users can create playlists that multiple participants edit in real-time."
+priority = "High"
+stimulus-response = "User invites collaborator → WebSocket session established → Edits sync in < 500ms"
+
+[[feature]]
+id = "FR-2"
+name = "Short-Form Audio Clips"
+description = "Users can record and share 30-second audio clips with effects."
+priority = "High"
+
+[[feature]]
+id = "FR-3"
+name = "Social Discovery Feed"
+description = "Algorithmic feed surfacing music based on social graph and listening history."
+priority = "Medium"
+
+[[feature]]
+id = "FR-4"
+name = "Offline Mode"
+description = "Downloaded playlists available without internet connection."
+priority = "Medium"

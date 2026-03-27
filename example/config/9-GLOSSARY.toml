@@ -1,0 +1,51 @@
+[[term]]
+term = "SRS"
+definition = "Software Requirements Specification — a document that describes the intended behavior, constraints, and quality attributes of a software system."
+
+[[term]]
+term = "IEEE 830"
+definition = "IEEE Recommended Practice for Software Requirements Specifications (IEEE Std 830-1998). The standard this template implements."
+
+[[term]]
+term = "TBD"
+definition = "To Be Determined — indicates information that is required but not yet available. All TBDs are tracked in Appendix C."
+
+[[term]]
+term = "FR"
+definition = "Functional Requirement — a statement of specific system behavior under defined conditions."
+
+[[term]]
+term = "NFR"
+definition = "Non-Functional Requirement — a constraint on the system's operation (performance, security, usability, etc.) rather than a specific behavior."
+
+[[term]]
+term = "API"
+definition = "Application Programming Interface — a set of defined methods and protocols for building and integrating software."
+
+[[term]]
+term = "RBAC"
+definition = "Role-Based Access Control — a method of restricting system access based on the roles of individual users within an organization."
+
+[[term]]
+term = "SLA"
+definition = "Service Level Agreement — a commitment between a service provider and client defining expected service levels (uptime, response time, etc.)."
+
+[[term]]
+term = "CI/CD"
+definition = "Continuous Integration / Continuous Delivery — a set of practices for automating the building, testing, and deployment of software."
+
+[[term]]
+term = "WCAG"
+definition = "Web Content Accessibility Guidelines — a set of recommendations for making web content more accessible to people with disabilities."
+
+[[term]]
+term = "Transluminescence"
+definition = "The property of materials appearing to emit soft diffuse light, creating an ethereal glass-like quality"
+
+[[term]]
+term = "Diffuse Glow"
+definition = "Multi-layered box-shadows simulating light scattering through translucent material"
+
+[[term]]
+term = "Displacement Map"
+definition = "An image encoding per-pixel offset vectors for simulating refraction"

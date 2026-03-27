@@ -1,0 +1,41 @@
+# §4 Overall Description
+# Keys match 4-DESCRIPTION.typ template reads.
+
+# perspective — §2.1: Product context, origin, relation to larger systems.
+# NOTE: The architecture figure is rendered by the template. Provide text description here.
+perspective = """TRANSLUX is a new, self-contained product providing a framework-agnostic transluminescent UI style system. It consists of a TypeScript core library, framework-specific adapters (Vanilla, React, Solid, Vue, Fourthwall), and a demonstration site. The core generates CSS effects from physics-based parameters; adapters translate these for each framework's lifecycle."""
+
+# perspective-diagram — ASCII art rendered in a figure by the template.
+perspective-diagram = """
+┌─────────────────────────────────────────────────┐
+│                  TRANSLUX Core                  │
+│  ┌───────────┐  ┌───────────┐  ┌────────────┐  │
+│  │  glow.ts  │  │ displace  │  │  index.ts  │  │
+│  │  ────────  │  │   .ts     │  │   ───────  │  │
+│  │ Diffuse   │  │ SVG Maps  │  │  API/FSM   │  │
+│  │ Shadows   │  │ Refract   │  │  State     │  │
+│  └─────┬─────┘  └────┬──────┘  └─────┬──────┘  │
+│        └──────────┬──┴───────────────┘          │
+│                   ▼                             │
+│  ┌─────────────────────────────────────────┐    │
+│  │              Adapters Layer              │    │
+│  │  vanilla │ react │ solid │ vue │ fwll    │    │
+│  └─────────────────────────────────────────┘    │
+└─────────────────────────────────────────────────┘
+"""
+perspective-diagram-caption = "TRANSLUX Architecture"
+
+# user-classes — §2.3
+user-classes = """Front-end developers integrating transluminescent effects into web applications. Ranges from beginners using `autoInit()` to advanced developers composing custom filter pipelines."""
+
+# environment — §2.4
+environment = """Modern web browsers (Chrome 90+, Firefox 88+, Safari 15+, Edge 90+) supporting CSS custom properties, CSS `filter`, and SVG 1.1. Node.js 18+ for build tooling."""
+
+# constraints — §2.5
+constraints = """Zero runtime dependencies. Must not exceed 50KB minified + gzipped. Must work without a bundler via `<script>` tag. Must not modify global CSS without explicit opt-in."""
+
+# user-documentation — §2.6
+user-documentation = """README with quick-start guide, API reference generated from TSDoc comments, interactive demo site, and framework-specific integration guides."""
+
+# assumptions — §2.7
+assumptions = """Users have a modern browser with JavaScript enabled. SVG filter support is available (excludes IE11). Users have basic familiarity with CSS custom properties."""

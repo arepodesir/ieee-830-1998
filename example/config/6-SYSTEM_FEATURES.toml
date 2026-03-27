@@ -1,0 +1,50 @@
+# §1: What product this SRS covers, revision, scope boundaries.
+
+[[feature]]
+id = "FR-1"
+name = "Diffuse Glow Generation"
+description = "The system shall generate multi-layered box-shadows simulating physically-based light diffusion."
+priority = "High"
+stimulus-response = "System input parameters → Inverse Square Falloff calculation → CSS box-shadow string"
+
+[[feature]]
+id = "FR-2"
+name = "Trans-Pride Color System"
+description = "The system shall provide color presets honoring the trans pride flag (Blue, Pink, White)."
+priority = "Medium"
+
+[[feature]]
+id = "FR-3"
+name = "SVG Displacement Maps"
+description = "The system shall generate SVG filters creating glass refraction effects using Convex Squircle surface functions."
+priority = "High"
+
+[[feature]]
+id = "FR-4"
+name = "Element Application"
+description = "The system shall apply effects to DOM elements via CSS selector strings, direct references, or data attributes."
+priority = "High"
+
+[[feature]]
+id = "FR-5"
+name = "RGB Blend Modes"
+description = "The system shall provide RGB channel separation for glass refraction effects using feColorMatrix."
+priority = "Medium"
+
+[[feature]]
+id = "FR-6"
+name = "FSM State Management"
+description = "The system shall implement a Finite State Machine for effect lifecycle control (Idle, Hovering, Active, Disabled)."
+priority = "High"
+
+[[feature]]
+id = "FR-7"
+name = "Scale Invariance"
+description = "The system shall maintain visual consistency across variable viewport scales by using relative typography and fluid layout constants."
+priority = "Medium"
+
+[[feature]]
+id = "FR-8"
+name = "User-Selection Control"
+description = "The system shall provide mechanisms to prevent text/element highlighting to maintain the 'Magic Glass' aesthetic."
+priority = "Low"

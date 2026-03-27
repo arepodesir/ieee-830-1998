@@ -1,0 +1,5 @@
+purpose = "MediTrack v2.0 is a cloud-based EHR platform for outpatient clinics. This SRS covers the clinical portal, patient mobile app, and FHIR interoperability layer."
+conventions = "Clinical requirements use CR- prefixes. Security requirements use SR-. All requirements are HIPAA-tagged where applicable."
+audience = "Clinical informaticists, software engineers, compliance officers, QA teams, and healthcare administrators."
+scope = "MediTrack provides patient record management, appointment scheduling, telemedicine visits, e-prescribing, and clinical decision support. It interoperates with laboratory, pharmacy, and insurance systems via HL7 FHIR R4."
+references = "HL7 FHIR R4 (https://hl7.org/fhir/R4/), HIPAA Security Rule (45 CFR Part 164), ONC Cures Act Final Rule"

@@ -1,0 +1,16 @@
+[[metadata.authors]]
+name = "Jordan Rivera"
+email = "jordan@harmoniclabs.io"
+affiliation = "Harmonic Labs Inc."
+corresponding = true
+
+[metadata]
+title = "TickTock"
+subtitle = "Social Music Streaming"
+version = "0.1.0"
+status = "Draft"
+date = "2026-03-02"
+organization = "Harmonic Labs Inc."
+document-type = "Software Requirements Specification"
+keywords = ["music", "streaming", "social"]
+abstract = "This document specifies requirements for TickTock, a social music platform featuring collaborative playlists, short-form audio clips, and algorithmic discovery."

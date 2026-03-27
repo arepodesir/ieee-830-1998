@@ -1,0 +1,30 @@
+perspective = "TickTock is a new product competing in the social music streaming space alongside Spotify and SoundCloud. It differentiates through real-time collaborative playlist editing and short-form audio sharing."
+
+perspective-diagram = """
+┌─────────────────────────────────────┐
+│           TickTock Platform         │
+│  ┌──────────┐  ┌────────────────┐  │
+│  │  Mobile   │  │   Web Player   │  │
+│  │  (React   │  │  (Next.js)     │  │
+│  │  Native)  │  │                │  │
+│  └─────┬─────┘  └───────┬────────┘  │
+│        └────────┬───────┘           │
+│                 ▼                   │
+│  ┌──────────────────────────────┐   │
+│  │       GraphQL API Gateway     │   │
+│  └──────────────┬────────────────┘   │
+│        ┌────────┼────────┐          │
+│        ▼        ▼        ▼          │
+│  ┌─────────┐┌────────┐┌─────────┐  │
+│  │ Stream  ││ Social ││ Content │  │
+│  │ Engine  ││ Graph  ││ Mgmt    │  │
+│  └─────────┘└────────┘└─────────┘  │
+└─────────────────────────────────────┘
+"""
+perspective-diagram-caption = "TickTock Platform Architecture"
+
+user-classes = "End users (listeners, creators), playlist curators, label partners, and platform administrators."
+environment = "iOS 16+, Android 13+, Chrome/Firefox/Safari. Backend on Kubernetes with PostgreSQL and Redis."
+constraints = "Must comply with DMCA. Audio latency < 200ms for collaborative sessions. Label API rate limits."
+user-documentation = "In-app onboarding flow, help center, API documentation portal for partners."
+assumptions = "Users have a stable internet connection (3G minimum). Licensed music catalogs are available via label APIs."

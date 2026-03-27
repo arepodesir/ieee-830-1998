@@ -1,0 +1,8 @@
+[[item]]
+description = "Specific FHIR profiles to be adopted for each resource type."
+
+[[item]]
+description = "Integration timeline with state immunization registries."
+
+[[item]]
+description = "Exact video codec requirements for telemedicine across all target devices."

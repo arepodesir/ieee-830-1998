@@ -1,0 +1,49 @@
+# §1: What product this SRS covers, revision, scope boundaries.
+
+[[interface]]
+title = "Web Dashboard"
+type = "user"
+description = "Primary browser-based interface. Describe screen layout, GUI standards, accessibility requirements, keyboard shortcuts, and error message conventions."
+
+[[interface]]
+title = "Mobile Application"
+type = "user"
+description = "Native iOS/Android application. Describe supported OS versions, screen sizes, gesture patterns, and offline capabilities."
+
+[[interface]]
+title = "Sensor Array"
+type = "hardware"
+description = "Describe device types, data/control interactions, communication protocols (USB, Bluetooth, SPI), and electrical specifications."
+
+[[interface]]
+title = "Database Engine"
+type = "software"
+description = "Connection to PostgreSQL 15+. Describe shared data items, API protocols, data formats, and integration constraints."
+
+[[interface]]
+title = "Authentication Provider"
+type = "software"
+description = "OAuth 2.0 / OIDC integration. Describe token flows, refresh strategies, claim mappings, and fallback behavior."
+
+[[interface]]
+title = "REST API"
+type = "communications"
+description = "HTTPS/JSON API implementing OpenAPI 3.0. Describe message formats, rate limits, authentication headers, versioning strategy, and webhook subscriptions."
+
+[[interface]]
+title = "Public API"
+type = "software"
+description = """
+```typescript
+export const tl = {
+  apply(target, options?): TLEffect | TLEffect[],
+  autoInit(selectors[]): void,
+  remove(target): void,
+  toggle(enabled?): boolean,
+  configure(options): TLState,
+  getState(): TLState,
+  subscribe(fn): () => void,
+  cleanup(): void,
+}
+```
+"""

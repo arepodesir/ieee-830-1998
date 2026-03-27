@@ -1,0 +1,25 @@
+# §1: What product this SRS covers, revision, scope boundaries.
+
+# metadata — Document metadata, rendered on cover page.
+# abstract — Cover Page abstract block. Rendered below title/authors.
+
+[[metadata.authors]]
+name = "Arepo Desir"
+email = "[EMAIL_ADDRESS]"
+affiliation = "Western Governors University"
+orcid = "0000-0003-4034-104X"
+postal = "1000 W 400 N, Orem, UT 84057"
+corresponding = true
+
+[metadata]
+title = "TRANSLUX" # Project name (appears on cover + headers)
+subtitle = "TRANSLUX" # Optional subtitle line
+version = "1.0" # SemVer, shown on cover + rubric
+status = "Draft" # Draft | In Review | Release Candidate | Final
+date = "3-1-2026" # Cover date (blank = today)
+organization = "Western Governors University" # Authoring org / company
+document-type = "Software Requirements Specification"
+keywords = ["software requirements", "IEEE 830", "SRS"]
+abstract = """This document specifies the software requirements for TRANSLUX, a framework-agnostic transluminescent UI style system. 
+              It describes the functional and non-functional requirements, external interface specifications, 
+              and design constraints in compliance with IEEE Standard 830-1998."""

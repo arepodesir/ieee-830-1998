@@ -1,0 +1,52 @@
+perspective = "MediTrack v2.0 replaces the legacy MediTrack v1.x desktop application. It migrates to a cloud-native architecture while maintaining backward compatibility for data import. The system interfaces with external labs, pharmacies, and insurance clearinghouses."
+
+perspective-diagram = """
+┌──────────────────────────────────────────────┐
+│              MediTrack Platform               │
+│  ┌──────────┐  ┌───────────┐  ┌──────────┐  │
+│  │ Clinical │  │  Patient  │  │  Admin   │  │
+│  │  Portal  │  │ Mobile App│  │ Console  │  │
+│  │  (React) │  │ (Flutter) │  │ (React)  │  │
+│  └─────┬────┘  └─────┬─────┘  └────┬─────┘  │
+│        └──────────┬──┴──────────────┘        │
+│                   ▼                          │
+│  ┌────────────────────────────────────────┐  │
+│  │         FHIR R4 API Gateway            │  │
+│  └──────┬─────────┬──────────┬────────────┘  │
+│         ▼         ▼          ▼               │
+│  ┌──────────┐┌─────────┐┌──────────────┐    │
+│  │  Patient ││Clinical ││ Telemedicine │    │
+│  │  Records ││Decision ││   Engine     │    │
+│  │  Service ││ Support ││  (WebRTC)    │    │
+│  └──────────┘└─────────┘└──────────────┘    │
+│                   │                          │
+│         ┌─────────┼──────────┐               │
+│         ▼         ▼          ▼               │
+│  ┌──────────┐┌─────────┐┌──────────┐        │
+│  │  Lab API ││Pharmacy ││Insurance │        │
+│  │  (FHIR)  ││  (NCPDP) ││(X12 837) │        │
+│  └──────────┘└─────────┘└──────────┘        │
+└──────────────────────────────────────────────┘
+"""
+perspective-diagram-caption = "MediTrack System Architecture"
+
+user-classes = """
+- *Clinicians*: Physicians and nurse practitioners accessing patient records and decision support (primary users)
+- *Patients*: Access their own records, schedule appointments, join telemedicine visits
+- *Administrators*: Manage users, configure workflows, view compliance reports
+- *Lab Technicians*: Submit and review lab results via FHIR interface
+"""
+
+environment = "AWS GovCloud (HIPAA-eligible). PostgreSQL 16 with encryption at rest. Redis for session management. Chrome/Firefox/Safari for web portal. iOS 16+/Android 13+ for patient app."
+
+constraints = """
+- HIPAA Security Rule compliance (45 CFR §164.312)
+- SOC 2 Type II certification required before launch
+- HL7 FHIR R4 for all external interoperability
+- Maximum 3-second page load for clinical workflows
+- Data residency within United States
+"""
+
+user-documentation = "Clinical workflow guides, patient app user manual, FHIR API developer documentation, administrator configuration guide, compliance audit procedures."
+
+assumptions = "Clinics have broadband internet (25 Mbps minimum). Clinical staff have completed EHR training. Existing patient data can be migrated from MediTrack v1.x via CSV import."

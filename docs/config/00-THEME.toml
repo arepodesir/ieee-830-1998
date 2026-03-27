@@ -1,0 +1,11 @@
+# IEEE 830-1998 SRS Template — Theme Configuration
+# All spacing values use Typst length syntax.
+
+section-gap = "1.5em"
+subsection-gap = "1em"
+paragraph-gap = "0.65em"
+
+[colors]
+primary = "#0a0508"
+accent = "#f472b6"
+text = "#e2e8f0"

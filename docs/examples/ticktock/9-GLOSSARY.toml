@@ -1,0 +1,11 @@
+[[term]]
+term = "Collaborative Playlist"
+definition = "A playlist that multiple users can edit simultaneously in real-time."
+
+[[term]]
+term = "HLS"
+definition = "HTTP Live Streaming — an adaptive bitrate streaming protocol."
+
+[[term]]
+term = "Social Graph"
+definition = "A network representation of user relationships (followers, friends)."
